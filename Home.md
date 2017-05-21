@@ -1,1 +1,1 @@
-Welcome to the humanitesnumeriques wiki!
+Page du projet en Humanités Numériques pour la publication de données en ligne
